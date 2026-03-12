@@ -1,0 +1,30 @@
+<svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer sphere/circle -->
+  <circle cx="25" cy="25" r="22" stroke="#ff6a00" stroke-width="2" fill="none"/>
+  <circle cx="25" cy="25" r="22" stroke="#ff6a00" stroke-width="0.5" fill="none" opacity="0.3"/>
+  
+  <!-- Inner rotating circles for depth -->
+  <ellipse cx="25" cy="25" rx="22" ry="10" stroke="#ff6a00" stroke-width="1" fill="none" opacity="0.4"/>
+  <ellipse cx="25" cy="25" rx="10" ry="22" stroke="#ff6a00" stroke-width="1" fill="none" opacity="0.4"/>
+  
+  <!-- Central 3D cube -->
+  <!-- Front face -->
+  <path d="M25 18 L32 22 L32 29 L25 33 L18 29 L18 22 Z" fill="#ff6a00" opacity="0.8"/>
+  
+  <!-- Top face -->
+  <path d="M25 15 L32 19 L32 22 L25 18 L18 22 L18 19 Z" fill="#ff6a00" opacity="0.9"/>
+  
+  <!-- Side face -->
+  <path d="M32 22 L32 29 L25 33 L25 26 Z" fill="#111111" opacity="0.6"/>
+  
+  <!-- Cube edges -->
+  <path d="M25 15 L32 19 L32 29 L25 33 L18 29 L18 19 Z" stroke="#111111" stroke-width="1.5" fill="none"/>
+  <line x1="25" y1="15" x2="25" y2="26" stroke="#111111" stroke-width="1.5"/>
+  <line x1="18" y1="19" x2="25" y2="26" stroke="#111111" stroke-width="1"/>
+  <line x1="32" y1="19" x2="25" y2="26" stroke="#111111" stroke-width="1"/>
+  
+  <!-- Corner accent points -->
+  <circle cx="25" cy="15" r="1.5" fill="#ff6a00"/>
+  <circle cx="32" cy="19" r="1.5" fill="#ff6a00"/>
+  <circle cx="18" cy="19" r="1.5" fill="#ff6a00"/>
+</svg>
